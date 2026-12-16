@@ -1,0 +1,1209 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NAPOLI — Trattoria &amp; Pizzeria | Pizzería Artesanal Contemporánea</title>
+  <meta name="description" content="Pizzería artesanal contemporánea inspirada en la tradición napolitana. Masa madre fermentada 72 horas, ingredientes DOP y horno de leña a 485 °C. Pedidos por WhatsApp y reservas.">
+  <meta name="theme-color" content="#161412">
+
+  <!-- Open Graph / Social -->
+  <meta property="og:type" content="restaurant.restaurant">
+  <meta property="og:title" content="NAPOLI — Forno &amp; Fermento | Pizzería Artesanal">
+  <meta property="og:description" content="Masa madre 72 horas, fuego vivo a 485 °C e ingredientes italianos seleccionados. Descubre nuestra carta editorial y haz tu pedido.">
+  <meta property="og:image" content="assets/images/logo.jpg">
+
+  <!-- Google Fonts: Expressive Editorial Serif + Contemporary Sans + Batch Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/styles.css">
+
+  <!-- Structured Data (SEO) -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Restaurant",
+      "name": "NAPOLI — Trattoria & Pizzeria",
+      "servesCuisine": ["Italiana", "Pizza Artesanal Napolitana"],
+      "priceRange": "$$",
+      "telephone": "+593 96 278 8641",
+      "email": "hola@fornonapoli.com",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "República y Diego de Almagro",
+        "addressLocality": "Ecuador",
+        "addressCountry": "EC"
+      },
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Lunes", "Miércoles", "Jueves", "Viernes","Sábado"],
+          "opens": "12:00 pm",
+          "closes": "21:30 pm"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Domingo"],
+          "opens": "19:00 pm",
+          "closes": "19:30 pm"
+        }
+      ]
+    }
+  </script>
+</head>
+<body>
+  <!-- Scroll Progress Indicator -->
+  <div class="scroll-progress" aria-hidden="true">
+    <div class="scroll-progress__bar" id="scrollProgressBar"></div>
+  </div>
+
+  <!-- =====================================================================
+       HEADER MINIMALISTA
+       ===================================================================== -->
+  <header class="site-header" id="siteHeader">
+    <div class="container site-header__inner">
+      <a href="#inicio" class="brand" aria-label="NAPOLI — Inicio">
+        <svg class="brand__mark" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+          <circle cx="20" cy="20" r="18" stroke="currentColor" stroke-width="1.2"/>
+          <path d="M12 24C12 17.5 16 12 20 12C24 12 28 17.5 28 24" stroke="currentColor" stroke-width="1.2"/>
+          <path d="M9 24H31" stroke="#C83E2B" stroke-width="1.5"/>
+          <circle cx="20" cy="18.5" r="2.2" fill="#C83E2B"/>
+        </svg>
+        <span class="brand__text">
+          <span class="brand__name">NAPOLI</span>
+          <span class="brand__sub">Trattoria &amp; Pizzeria</span>
+        </span>
+      </a>
+
+      <nav class="site-nav" aria-label="Navegación principal">
+        <a href="#inicio" class="site-nav__link is-active">Inicio</a>
+        <a href="#historia" class="site-nav__link">Nuestra historia</a>
+        <a href="#menu" class="site-nav__link">Menú</a>
+        <a href="#experiencia" class="site-nav__link">Experiencia</a>
+        <a href="#contacto" class="site-nav__link">Contacto</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="header-order-btn" id="openOrderDrawerBtn" aria-label="Abrir pedido actual">
+          <span>Pedir ahora</span>
+          <span class="order-badge" id="headerOrderCount" data-count="0">0</span>
+        </button>
+
+        <button
+          type="button"
+          class="nav-toggle"
+          id="navToggle"
+          aria-expanded="false"
+          aria-controls="mobileDrawer"
+          aria-label="Abrir menú de navegación">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+    <nav class="mobile-drawer__nav" aria-label="Navegación móvil">
+      <a href="#inicio" class="mobile-drawer__link">Inicio</a>
+      <a href="#historia" class="mobile-drawer__link">Nuestra historia</a>
+      <a href="#menu" class="mobile-drawer__link">Menú</a>
+      <a href="#experiencia" class="mobile-drawer__link">Experiencia</a>
+      <a href="#galeria" class="mobile-drawer__link">Galería</a>
+      <a href="#pedidos" class="mobile-drawer__link">Pedidos y Reservas</a>
+      <a href="#contacto" class="mobile-drawer__link">Contacto</a>
+    </nav>
+    <div class="mobile-drawer__meta">
+      <span>Calle Palermo Viejo 1428 · Lun a Dom desde 12:00 h</span>
+      <a href="https://wa.me/593962788641" target="_blank" rel="noopener noreferrer">WhatsApp: +593 987135012</a>
+    </div>
+  </div>
+
+  <main>
+    <!-- ===================================================================
+         1. INICIO — HERO CINEMATOGRÁFICO
+         =================================================================== -->
+    <section class="hero" id="inicio" aria-label="Portada principal">
+      <div class="hero__media" data-parallax="0.22">
+        <img
+          src="assets/images/hero.jpg"
+          alt="Pizzaiolo deslizando una pizza artesanal napolitana recién salida del horno de leña encendido"
+          class="hero__img"
+          fetchpriority="high">
+      </div>
+      <div class="hero__vignette" aria-hidden="true"></div>
+
+      <div class="hero__content">
+        <p class="hero__kicker">Forno a Legna · Fermentación 72 Horas · Est. 2019</p>
+        <h1 class="hero__title">
+          <span>NAPOLI</span>
+          <span class="hero__subtitle-line">El pulso vivo de la masa y el fuego</span>
+        </h1>
+        <p class="hero__lead">
+          Harina italiana molida a piedra, tomates San Marzano DOP y noventa segundos a 485&nbsp;°C. Alta pizzería artesanal en su forma más pura.
+        </p>
+        <div class="hero__cta">
+          <a href="#menu" class="btn btn--primary">Explorar menú</a>
+          <a href="#pedidos" class="btn btn--outline-light">Pedir ahora</a>
+        </div>
+      </div>
+
+      <a href="#historia" class="hero__scroll" aria-label="Desplazarse hacia Nuestra historia">
+        <span>Descubrir</span>
+        <span class="hero__scroll-line" aria-hidden="true"></span>
+      </a>
+    </section>
+
+    <!-- Editorial Manifesto Strip -->
+    <div class="manifesto-strip" aria-hidden="true">
+      <div class="manifesto-strip__track">
+        <span class="manifesto-strip__item">Masa Madre 72h</span>
+        <span class="manifesto-strip__item">Harina Tipo 00 Italiana</span>
+        <span class="manifesto-strip__item">Horno de Leña 485°C</span>
+        <span class="manifesto-strip__item">Pomodoro San Marzano DOP</span>
+        <span class="manifesto-strip__item">Fior di Latte Artesanal</span>
+        <span class="manifesto-strip__item">Hidratación 70%</span>
+        <span class="manifesto-strip__item">Masa Madre 72h</span>
+        <span class="manifesto-strip__item">Harina Tipo 00 Italiana</span>
+        <span class="manifesto-strip__item">Horno de Leña 485°C</span>
+        <span class="manifesto-strip__item">Pomodoro San Marzano DOP</span>
+        <span class="manifesto-strip__item">Fior di Latte Artesanal</span>
+        <span class="manifesto-strip__item">Hidratación 70%</span>
+      </div>
+    </div>
+
+    <!-- ===================================================================
+         2. NUESTRA ESENCIA — HISTORIA Y FILOSOFÍA
+         =================================================================== -->
+    <section class="section-essence" id="historia">
+      <div class="container">
+        <div class="essence-grid">
+          <div class="essence-story">
+            <span class="eyebrow reveal-text">Nuestra esencia</span>
+            <h2 class="display-title essence-story__title reveal-text">
+              Paciencia lenta.<br>
+              <em>Fuego inmediato.</em>
+            </h2>
+            <p class="essence-story__lead reveal-text">
+              En NAPOLI creemos que una gran pizza comienza tres días antes de tocar la pala de madera.
+            </p>
+            <p class="essence-story__body reveal-text">
+              La trayectoria de Trattoria Napoli comenzó en el año 2018, marcando un hito en la capital al convertirnos en la primera trattoria napolitana en establecerse en Quito. Desde nuestros inicios, asumimos el reto de introducir la auténtica pizza napolitana en el mercado local, respetando fielmente los estándares de una tradición centenaria. Para lograrlo, cada una de nuestras piezas se elabora cuidadosamente en hornos de leña, una técnica que nos permite obtener ese sabor ahumado y esa textura elástica y aireada que tanto nos distingue. Además, mantenemos un compromiso inquebrantable con la calidad, trabajando exclusivamente con ingredientes importados que garantizan la máxima autenticidad en cada bocado.
+              En la actualidad, nuestra propuesta gastronómica ha evolucionado para ofrecer una experiencia italiana completa. Contamos con una carta que reúne las mejores recetas napolitanas, incluyendo una exquisita variedad de pastas, risottos, ñoquis artesanales, ensaladas frescas y postres tradicionales. Cada una de estas preparaciones está diseñada para ser disfrutada junto a nuestra gran selección de vinos, cuidadosamente curada para realzar los sabores de nuestra cocina.
+              En Trattoria Napoli, fusionamos la herencia italiana, la excelencia en los ingredientes y una profunda pasión por el servicio, con el objetivo de crear una experiencia única e inolvidable en cada visita. Este estándar de calidad es posible gracias a que formamos parte del grupo Costa Sierra, una organización que se ha consolidado como un referente indiscutible de la gastronomía de alto nivel en todo el Ecuador.
+            </p>
+
+            <div class="essence-metrics reveal-text">
+              <div>
+                <span class="metric-item__val">72h</span>
+                <span class="metric-item__label">Maduración en frío</span>
+              </div>
+              <div>
+                <span class="metric-item__val">485°C</span>
+                <span class="metric-item__label">Cúpula de ladrillo</span>
+              </div>
+              <div>
+                <span class="metric-item__val">90s</span>
+                <span class="metric-item__label">Cocción a leña de roble</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="essence-visual">
+            <div class="editorial-seal" aria-hidden="true">
+              <span>Lievito Madre<br>· 70% Idro ·<br>Napoli</span>
+            </div>
+            <div class="essence-visual__main reveal-mask" data-parallax="0.06">
+              <img
+                src="assets/images/essence-dough.jpg"
+                alt="Manos de maestro pizzaiolo estirando delicadamente una masa fermentada sobre mesada de mármol travertino con harina Tipo 00"
+                loading="lazy">
+            </div>
+            <div class="essence-visual__inset reveal-mask" data-parallax="-0.07">
+              <img
+                src="assets/images/art-crust-macro.jpg"
+                alt="Detalle macro del borde aireado y tostado del cornicione con mozzarella fundida y albahaca"
+                loading="lazy">
+            </div>
+          </div>
+        </div>
+
+        <div class="essence-pillars">
+          <article class="pillar-card reveal-text">
+            <span class="pillar-card__num">01 — FERMENTACIÓN</span>
+            <h3 class="pillar-card__title">Biga viva y reposo prolongado</h3>
+            <p class="pillar-card__desc">
+              Cada tanda fermenta lentamente entre 48 y 72 horas a 4&nbsp;°C para desarrollar aromas complejos de cereal tostado y una ligereza inconfundible.
+            </p>
+          </article>
+          <article class="pillar-card reveal-text">
+            <span class="pillar-card__num">02 — DESPENSA</span>
+            <h3 class="pillar-card__title">Materia prima sin artificios</h3>
+            <p class="pillar-card__desc">
+              Tomates San Marzano triturados a mano solo con sal marina, mozzarella fior di latte diaria, albahaca de huerta y aceite de oliva virgen extra prensado en frío.
+            </p>
+          </article>
+          <article class="pillar-card reveal-text">
+            <span class="pillar-card__num">03 — EL FORNO</span>
+            <h3 class="pillar-card__title">Aliento de roble y piedra volcánica</h3>
+            <p class="pillar-card__desc">
+              Nuestro horno artesanal mantiene una bóveda térmica constante que sella la humedad interior mientras carameliza el borde en motas doradas.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ROSA 2 Signature Full-Bleed Parallax Interlude -->
+    <section class="editorial-band" aria-label="Manifiesto gastronómico">
+      <div class="editorial-band__bg" data-parallax="0.25">
+        <img
+          src="assets/images/art-crust-macro.jpg"
+          alt="Primer plano cinematográfico de masa fermentada con queso fundido y salsa de tomate"
+          loading="lazy">
+      </div>
+      <div class="editorial-band__scrim" aria-hidden="true"></div>
+      <div class="editorial-band__inner">
+        <div class="editorial-band__ornament reveal-text">
+          <span>✦</span>
+          <span>Manifiesto de Cocina</span>
+          <span>✦</span>
+        </div>
+        <h2 class="editorial-band__title reveal-text">
+          Harina, agua,<br>
+          <em>tiempo y brasa.</em>
+        </h2>
+        <p class="editorial-band__quote reveal-text">
+          No ocultamos la materia prima detrás del exceso. Cada pizza es una composición equilibrada entre acidez dulce, cremosidad tibia y perfume de humo limpio.
+        </p>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         3. EL MENÚ — PROTAGONISMO GASTRONÓMICO
+         =================================================================== -->
+    <section class="section-menu" id="menu">
+      <div class="container">
+        <div class="menu-header">
+          <div>
+            <span class="eyebrow reveal-text">La Carta Editorial</span>
+            <h2 class="display-title menu-header__title reveal-text">
+              El Menú <em>de Estación</em>
+            </h2>
+          </div>
+          <p class="menu-header__intro reveal-text">
+            Todas nuestras pizzas miden 32&nbsp;cm, se estiran a mano en el momento y se hornean sobre piedra volcánica. Haz clic en <strong>+ Añadir</strong> para armar tu pedido directo por WhatsApp.
+          </p>
+        </div>
+
+        <!-- Category Tabs -->
+        <div class="menu-tabs" role="tablist" aria-label="Categorías del menú">
+          <button type="button" class="menu-tab is-active" role="tab" aria-selected="true" data-tab="clasicas">
+            Pizzas Clásicas <span class="menu-tab__count">03</span>
+          </button>
+          <button type="button" class="menu-tab" role="tab" aria-selected="false" data-tab="autor">
+            Pizzas de Autor <span class="menu-tab__count">03</span>
+          </button>
+          <button type="button" class="menu-tab" role="tab" aria-selected="false" data-tab="ensaladas">
+            Ensaladas <span class="menu-tab__count">02</span>
+          </button>
+          <button type="button" class="menu-tab" role="tab" aria-selected="false" data-tab="lasana">
+            Lasaña <span class="menu-tab__count">02</span>
+          </button>
+          <button type="button" class="menu-tab" role="tab" aria-selected="false" data-tab="cocteleria">
+            Coctelería <span class="menu-tab__count">02</span>
+          </button>
+          <button type="button" class="menu-tab" role="tab" aria-selected="false" data-tab="vinos">
+            Vino <span class="menu-tab__count">02</span>
+          </button>
+        </div>
+
+        <!-- Panel 1: Pizzas Clásicas -->
+        <div class="menu-panel is-active" id="panel-clasicas" role="tabpanel">
+          <div class="menu-editorial-layout">
+            <article class="dish-card dish-card--featured">
+              <div class="dish-card__media reveal-mask">
+                <span class="dish-card__tag dish-card__tag--tomato">Firma de la Casa</span>
+                <img
+                  src="assets/images/margarita.jpg"
+                  alt="Pizza Margherita Verace con salsa San Marzano, fior di latte y albahaca"
+                  class="dish-card__img"
+                  loading="lazy">
+              </div>
+              <div class="dish-card__body">
+                <div class="dish-card__head">
+                  <h3 class="dish-card__name">Margherita</h3>
+                  <span class="dish-card__dots" aria-hidden="true"></span>
+                  <span class="dish-card__price">$10.00</span>
+                </div>
+                <p class="dish-card__desc">
+                  <br>La arquitectura original de Nápoles en su expresión más honesta. Tomate dulce triturado en crudo, queso fior di latte fundido al instante y hojas tiernas de albahaca perfumadas con aceite de oliva virgen extra.<br>
+                  <br>
+                </p>
+                <div class="dish-card__ingredients">
+                  <span class="ingredient-pill">Tomate</span>
+                  <span class="ingredient-pill">Mozzarella</span>
+                  <span class="ingredient-pill">Albahaca Fresca</span>
+                  <span class="ingredient-pill">Aceite de Oliva</span>
+                  <span class="ingredient-pill">Parmesano</span>
+                </div>
+                <div class="dish-card__footer">
+                  <span class="dish-card__note">Vegetariana · Masa 72h</span>
+                  <button type="button" class="btn-add-dish" data-dish="Margherita Verace" data-price="10.00">+ Añadir</button>
+                </div>
+              </div>
+            </article>
+
+            <article class="dish-card dish-card--standard">
+              <div class="dish-card__media reveal-mask">
+                <span class="dish-card__tag">Picante Artesanal</span>
+                <img
+                  src="assets/images/menu-diavola.jpg"
+                  alt="Pizza Diavola Calabrese con salami picante crocante y miel de chile"
+                  class="dish-card__img"
+                  loading="lazy">
+              </div>
+              <div class="dish-card__body">
+                <div class="dish-card__head">
+                  <h3 class="dish-card__name">Diavola Calabrese</h3>
+                  <span class="dish-card__dots" aria-hidden="true"></span>
+                  <span class="dish-card__price">$16.80</span>
+                </div>
+                <p class="dish-card__desc">
+                  <br>Rodajas finas de soppressata curada que se rizan y doran al calor del roble, equilibradas con orégano fresco y un hilo sutil de aceite picante de peperoncino.<br>
+                
+                </p>
+                <div class="dish-card__ingredients">
+                  <span class="ingredient-pill">Tomato</span>
+                  <span class="ingredient-pill">Mozzarella</span>
+                  <span class="ingredient-pill">Salami italiano</span>
+                  <span class="ingredient-pill">Ají Molido</span>
+                  <span class="ingredient-pill">Albahaca</span>
+                  <span class="ingredient-pill">Aceite de Oliva</span>
+                  <span class="ingredient-pill">Parmesano</span>
+                  
+                </div>
+                <div class="dish-card__footer">
+                  <span class="dish-card__note">Intensidad Media</span>
+                  <button type="button" class="btn-add-dish" data-dish="Diavola Calabrese" data-price="16.80">+ Añadir</button>
+                </div>
+              </div>
+            </article>
+
+            <article class="dish-card dish-card--standard dish-card--offset">
+              <div class="dish-card__media reveal-mask">
+                <span class="dish-card__tag">Tradición Pura</span>
+                <img
+                  src="assets/images/pepe.jpg"
+                  alt="Pizza Marinara Tradizionale recién entrada al horno de leña"
+                  class="dish-card__img"
+                  style="object-position: 62% 62%;"
+                  loading="lazy">
+              </div>
+              <div class="dish-card__body">
+                <div class="dish-card__head">
+                  <h3 class="dish-card__name">Margherita Pepperoni</h3>
+                  <span class="dish-card__dots" aria-hidden="true"></span>
+                  <span class="dish-card__price">$12.00</span>
+                </div>
+                <p class="dish-card__desc">
+                  Preparada sobre una masa artesanal horneada con salsa de tomate natural, queso mozzarella derretido, hojas frescas de albahaca aromática y crujientes rodajas de pepperoni ligeramente picante, finalizada con un sutil toque de aceite de oliva.                </p>
+                <div class="dish-card__ingredients">
+                  <span class="ingredient-pill">San Marzano DOP</span>
+                  <span class="ingredient-pill">Ajo Confitado</span>
+                  <span class="ingredient-pill">Orégano Silvestre</span>
+                </div>
+                <div class="dish-card__footer">
+                  <span class="dish-card__note">100% Plant-Based</span>
+                  <button type="button" class="btn-add-dish" data-dish="Marinara Antica" data-price="12.90">+ Añadir</button>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <!-- Panel 2: Pizzas de Autor -->
+        <div class="menu-panel" id="panel-autor" role="tabpanel">
+          <div class="menu-editorial-layout">
+            <article class="dish-card dish-card--featured">
+              <div class="dish-card__media">
+                <span class="dish-card__tag dish-card__tag--tomato">Edición Limitada</span>
+                <img
+                  src="assets/images/menu-burrata.jpg"
+                  alt="Pizza Burrata & Prosciutto di Parma con rúcula silvestre y láminas de Parmigiano"
+                  class="dish-card__img"
+                  loading="lazy">
+              </div>
+              <div class="dish-card__body">
+                <div class="dish-card__head">
+                  <h3 class="dish-card__name">Burrata &amp; Prosciutto</h3>
+                  <span class="dish-card__dots" aria-hidden="true"></span>
+                  <span class="dish-card__price">$19.40</span>
+                </div>
+                <p class="dish-card__desc">
+                  Base de tomate y masa aireada coronada fuera del horno con una burrata fresca entera de corazón cremoso, prosciutto crudo de 18 meses, rúcula silvestre y lascas de Parmigiano Reggiano.
+                </p>
+                <div class="dish-card__ingredients">
+                  <span class="ingredient-pill">Burrata Pugliese</span>
+                  <span class="ingredient-pill">Prosciutto 18m</span>
+                  <span class="ingredient-pill">Rúcula</span>
+                  <span class="ingredient-pill">Parmigiano 24m</span>
+                </div>
+                <div class="dish-card__footer">
+                  <span class="dish-card__note">Para compartir</span>
+                  <button type="button" class="btn-add-dish" data-dish="Burrata & Prosciutto" data-price="19.40">+ Añadir</button>
+                </div>
+              </div>
+            </article>
+
+            <article class="dish-card dish-card--standard">
+              <div class="dish-card__media">
+                <span class="dish-card__tag">Dulce &amp; Fuego</span>
+                <img
+                  src="assets/images/menu-diavola.jpg"
+                  alt="Pizza Calabrese Miele con salami curado y miel picante"
+                  class="dish-card__img"
+                  style="object-position: 30% 40%;"
+                  loading="lazy">
+              </div>
+              <div class="dish-card__body">
+                <div class="dish-card__head">
+                  <h3 class="dish-card__name">Calabrese &amp; Miele</h3>
+                  <span class="dish-card__dots" aria-hidden="true"></span>
+                  <span class="dish-card__price">$17.90</span>
+                </div>
+                <p class="dish-card__desc">
+                  Contraste vibrante entre soppressata tostada, provolone ahumado y un toque final de miel multifloral infusionada con guindilla roja.
+                </p>
+                <div class="dish-card__ingredients">
+                  <span class="ingredient-pill">Soppressata</span>
+                  <span class="ingredient-pill">Provolone</span>
+                  <span class="ingredient-pill">Miel de Chile</span>
+                </div>
+                <div class="dish-card__footer">
+                  <span class="dish-card__note">Favorita nocturna</span>
+                  <button type="button" class="btn-add-dish" data-dish="Calabrese & Miele" data-price="17.90">+ Añadir</button>
+                </div>
+              </div>
+            </article>
+
+            <article class="dish-card dish-card--standard dish-card--offset">
+              <div class="dish-card__media">
+                <span class="dish-card__tag">Masa Bianca</span>
+                <img
+                  src="assets/images/essence-dough.jpg"
+                  alt="Pizza Bianca de masa madre fermentada con quesos italianos y hierbas"
+                  class="dish-card__img"
+                  style="object-position: 50% 60%;"
+                  loading="lazy">
+              </div>
+              <div class="dish-card__body">
+                <div class="dish-card__head">
+                  <h3 class="dish-card__name">Quattro Formaggi &amp; Salvia</h3>
+                  <span class="dish-card__dots" aria-hidden="true"></span>
+                  <span class="dish-card__price">$17.60</span>
+                </div>
+                <p class="dish-card__desc">
+                  Emulsión sedosa de fior di latte, gorgonzola dolce, fontina alpina y Parmigiano Reggiano perfumada con hojas crujientes de salvia y pimienta negra recién molida.
+                </p>
+                <div class="dish-card__ingredients">
+                  <span class="ingredient-pill">Gorgonzola Dolce</span>
+                  <span class="ingredient-pill">Fontina</span>
+                  <span class="ingredient-pill">Salvia Crocante</span>
+                </div>
+                <div class="dish-card__footer">
+                  <span class="dish-card__note">Vegetariana · Bianca</span>
+                  <button type="button" class="btn-add-dish" data-dish="Quattro Formaggi & Salvia" data-price="17.60">+ Añadir</button>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <!-- Panel 3: Ensaladas -->
+        <div class="menu-panel" id="panel-ensaladas" role="tabpanel">
+          <div class="menu-editorial-layout">
+            <article class="dish-card dish-card--featured">
+              <div class="dish-card__media">
+                <span class="dish-card__tag">Huerta Mediterránea</span>
+                <img
+                  src="assets/images/ensalada3.jpg"
+                  alt="Ensalada de burrata fresca, rúcula y láminas de parmigiano con pan de masa madre"
+                  class="dish-card__img"
+                  style="object-position: center 45%;"
+                  loading="lazy">
+              </div>
+              <div class="dish-card__body">
+                <div class="dish-card__head">
+                  <h3 class="dish-card__name">Burrata, Rúcula &amp; Pan al Forno</h3>
+                  <span class="dish-card__dots" aria-hidden="true"></span>
+                  <span class="dish-card__price">$13.80</span>
+                </div>
+                <p class="dish-card__desc">
+                  Burrata cremosa acompañada de hojas tiernas de rúcula silvestre, tomates asados al horno de leña, lascas de Parmigiano, aceite de oliva extra virgen y focaccia tibia de masa madre.
+                </p>
+                <div class="dish-card__ingredients">
+                  <span class="ingredient-pill">Burrata Fresca</span>
+                  <span class="ingredient-pill">Tomates Asados</span>
+                  <span class="ingredient-pill">Focaccia 72h</span>
+                </div>
+                <div class="dish-card__footer">
+                  <span class="dish-card__note">Ideal como entrada</span>
+                  <button type="button" class="btn-add-dish" data-dish="Burrata, Rúcula & Pan al Forno" data-price="13.80">+ Añadir</button>
+                </div>
+              </div>
+            </article>
+
+            <article class="dish-card dish-card--standard">
+              <div class="dish-card__media">
+                <span class="dish-card__tag">Clásica Fresca</span>
+                <img
+                  src="assets/images/ensalada2.jpg"
+                  alt="Ingredientes frescos de caprese con albahaca, mozzarella y tomate"
+                  class="dish-card__img"
+                  style="object-position: 85% 65%;"
+                  loading="lazy">
+              </div>
+              <div class="dish-card__body">
+                <div class="dish-card__head">
+                  <h3 class="dish-card__name">Caprese di Bufala</h3>
+                  <span class="dish-card__dots" aria-hidden="true"></span>
+                  <span class="dish-card__price">$12.40</span>
+                </div>
+                <p class="dish-card__desc">
+                  Tomates reliquia seleccionados, bocconcini de búfala rasgados a mano, albahaca fresca, escamas de sal marina y reducción de aceto balsámico de Módena.
+                </p>
+                <div class="dish-card__ingredients">
+                  <span class="ingredient-pill">Mozzarella di Bufala</span>
+                  <span class="ingredient-pill">Aceto di Modena</span>
+                  <span class="ingredient-pill">Sal en Escamas</span>
+                </div>
+                <div class="dish-card__footer">
+                  <span class="dish-card__note">Sin TACC opcional</span>
+                  <button type="button" class="btn-add-dish" data-dish="Caprese di Bufala" data-price="12.40">+ Añadir</button>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <!-- Panel 4: Lasaña -->
+        <div class="menu-panel" id="panel-lasana" role="tabpanel">
+          <div class="menu-editorial-layout">
+            <article class="dish-card dish-card--featured">
+              <div class="dish-card__media">
+                <span class="dish-card__tag dish-card__tag--tomato">Horneada en Terracota</span>
+                <img
+                  src="assets/images/menu-lasagna.jpg"
+                  alt="Lasagna al Forno de la casa en fuente de terracota con corteza gratinada de Parmigiano"
+                  class="dish-card__img"
+                  loading="lazy">
+              </div>
+              <div class="dish-card__body">
+                <div class="dish-card__head">
+                  <h3 class="dish-card__name">Lasagna Di carne</h3>
+                  <span class="dish-card__dots" aria-hidden="true"></span>
+                  <span class="dish-card__price">$12.00</span>
+                </div>
+                <p class="dish-card__desc">
+                  Siete láminas de pasta fresca al huevo intercaladas con ragù braseado lentamente durante seis horas, bechamel sedosa con nuez moscada y costra dorada de Parmigiano Reggiano al horno de leña.
+                </p>
+                <div class="dish-card__ingredients">
+                  <span class="ingredient-pill">Pasta Fresca</span>
+                  <span class="ingredient-pill">Ragù 6 Horas</span>
+                  <span class="ingredient-pill">Bechamel</span>
+                  <span class="ingredient-pill">Parmigiano</span>
+                </div>
+                <div class="dish-card__footer">
+                  <span class="dish-card__note">Porción individual abundante</span>
+                  <button type="button" class="btn-add-dish" data-dish="Lasagna al Forno della Casa" data-price="12.00">+ Añadir</button>
+                </div>
+              </div>
+            </article>
+
+            <article class="dish-card dish-card--standard">
+              <div class="dish-card__media">
+                <span class="dish-card__tag">Vegetariana al Horno</span>
+                <img
+                  src="assets/images/lasana1.jpg"
+                  alt="Lasagna gratinada de vegetales asados y quesos italianos"
+                  class="dish-card__img"
+                  style="object-position: center 25%;"
+                  loading="lazy">
+              </div>
+              <div class="dish-card__body">
+                <div class="dish-card__head">
+                  <h3 class="dish-card__name">Lasagna di Pollo &amp; Ricotta</h3>
+                  <span class="dish-card__dots" aria-hidden="true"></span>
+                  <span class="dish-card__price">$12.00</span>
+                </div>
+                <p class="dish-card__desc">
+                  Berenjenas asadas sobre las brasas, ricotta cremosa con albahaca, salsa pomodoro dulce y mozzarella gratinada al punto justo.
+                </p>
+                <div class="dish-card__ingredients">
+                  <span class="ingredient-pill">Berenjenas a la Brasa</span>
+                  <span class="ingredient-pill">Ricotta Artesanal</span>
+                  <span class="ingredient-pill">Pomodoro</span>
+                </div>
+                <div class="dish-card__footer">
+                  <span class="dish-card__note">Vegetariana</span>
+                  <button type="button" class="btn-add-dish" data-dish="Lasagna di Melanzane & Ricotta" data-price="15.40">+ Añadir</button>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <!-- Panel 5: Coctelería -->
+        <div class="menu-panel" id="panel-cocteleria" role="tabpanel">
+          <div class="menu-editorial-layout">
+            <article class="dish-card dish-card--featured">
+              <div class="dish-card__media">
+                <span class="dish-card__tag">Aperitivo Italiano</span>
+                <img
+                  src="assets/images/menu-cocktail.jpg"
+                  alt="Negroni Sbagliato con naranja sanguina y romero sobre barra de mármol travertino"
+                  class="dish-card__img"
+                  loading="lazy">
+              </div>
+              <div class="dish-card__body">
+                <div class="dish-card__head">
+                  <h3 class="dish-card__name">Negroni Sbagliato &amp; Rosmarino</h3>
+                  <span class="dish-card__dots" aria-hidden="true"></span>
+                  <span class="dish-card__price">$8.90</span>
+                </div>
+                <p class="dish-card__desc">
+                  Bitter italiano macerado, vermut rosso artesanal y espumante brut servido sobre hielo tallado a mano, perfumado con piel de naranja sanguina y romero fresco.
+                </p>
+                <div class="dish-card__ingredients">
+                  <span class="ingredient-pill">Campari</span>
+                  <span class="ingredient-pill">Vermut Rosso</span>
+                  <span class="ingredient-pill">Prosecco Brut</span>
+                  <span class="ingredient-pill">Romero</span>
+                </div>
+                <div class="dish-card__footer">
+                  <span class="dish-card__note">Maridaje ideal: Diavola</span>
+                  <button type="button" class="btn-add-dish" data-dish="Negroni Sbagliato & Rosmarino" data-price="8.90">+ Añadir</button>
+                </div>
+              </div>
+            </article>
+
+            <article class="dish-card dish-card--standard">
+              <div class="dish-card__media">
+                <span class="dish-card__tag">Cítrico &amp; Burbuja</span>
+                <img
+                  src="assets/images/coctel2.png"
+                  alt="Aperitivo italiano cítrico en copa tallada"
+                  class="dish-card__img"
+                  style="object-position: center 70%;"
+                  loading="lazy">
+              </div>
+              <div class="dish-card__body">
+                <div class="dish-card__head">
+                  <h3 class="dish-card__name">Spritz al Pompelmo &amp; Oliva</h3>
+                  <span class="dish-card__dots" aria-hidden="true"></span>
+                  <span class="dish-card__price">$8.40</span>
+                </div>
+                <p class="dish-card__desc">
+                  Aperitivo botánico de pomelo rosado, prosecco seco y soda mineral con aceituna verde castelvetrano y twist cítrico.
+                </p>
+                <div class="dish-card__ingredients">
+                  <span class="ingredient-pill">Aperitivo Botánico</span>
+                  <span class="ingredient-pill">Pomelo Rosado</span>
+                  <span class="ingredient-pill">Prosecco</span>
+                </div>
+                <div class="dish-card__footer">
+                  <span class="dish-card__note">Baja graduación</span>
+                  <button type="button" class="btn-add-dish" data-dish="Spritz al Pompelmo & Oliva" data-price="840">+ Añadir</button>
+                </div>
+              </div>
+            </article>
+            <!-- Panel 5: Vinos -->
+            <div class="menu-panel" id="panel-vinos" role="tabpanel">
+          <div class="menu-editorial-layout">
+            <article class="dish-card dish-card--featured">
+              <div class="dish-card__media">
+                <span class="dish-card__tag">Aperitivo Italiano</span>
+                <img
+                  src="assets/images/coctel2.png"
+                  alt="Negroni Sbagliato con naranja sanguina y romero sobre barra de mármol travertino"
+                  class="dish-card__img"
+                  loading="lazy">
+              </div>
+              <div class="dish-card__body">
+                <div class="dish-card__head">
+                  <h3 class="dish-card__name">Negroni Sbagliato &amp; Rosmarino</h3>
+                  <span class="dish-card__dots" aria-hidden="true"></span>
+                  <span class="dish-card__price">$8.90</span>
+                </div>
+                <p class="dish-card__desc">
+                  Bitter italiano macerado, vermut rosso artesanal y espumante brut servido sobre hielo tallado a mano, perfumado con piel de naranja sanguina y romero fresco.
+                </p>
+                <div class="dish-card__ingredients">
+                  <span class="ingredient-pill">Campari</span>
+                  <span class="ingredient-pill">Vermut Rosso</span>
+                  <span class="ingredient-pill">Prosecco Brut</span>
+                  <span class="ingredient-pill">Romero</span>
+                </div>
+                <div class="dish-card__footer">
+                  <span class="dish-card__note">Maridaje ideal: Diavola</span>
+                  <button type="button" class="btn-add-dish" data-dish="Negroni Sbagliato & Rosmarino" data-price="8900">+ Añadir</button>
+                </div>
+              </div>
+            </article>
+
+            <article class="dish-card dish-card--standard">
+              <div class="dish-card__media">
+                <span class="dish-card__tag">Cítrico &amp; Burbuja</span>
+                <img
+                  src="assets/images/menu-cocktail.jpg"
+                  alt="Aperitivo italiano cítrico en copa tallada"
+                  class="dish-card__img"
+                  style="object-position: center 70%;"
+                  loading="lazy">
+              </div>
+              <div class="dish-card__body">
+                <div class="dish-card__head">
+                  <h3 class="dish-card__name">Spritz al Pompelmo &amp; Oliva</h3>
+                  <span class="dish-card__dots" aria-hidden="true"></span>
+                  <span class="dish-card__price">$8.40</span>
+                </div>
+                <p class="dish-card__desc">
+                  Aperitivo botánico de pomelo rosado, prosecco seco y soda mineral con aceituna verde castelvetrano y twist cítrico.
+                </p>
+                <div class="dish-card__ingredients">
+                  <span class="ingredient-pill">Aperitivo Botánico</span>
+                  <span class="ingredient-pill">Pomelo Rosado</span>
+                  <span class="ingredient-pill">Prosecco</span>
+                </div>
+                <div class="dish-card__footer">
+                  <span class="dish-card__note">Baja graduación</span>
+                  <button type="button" class="btn-add-dish" data-dish="Spritz al Pompelmo & Oliva" data-price="8400">+ Añadir</button>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         4. EL ARTE DE LA PIZZA — EXPERIENCIA VISUAL (STICKY SCROLL)
+         =================================================================== -->
+    <section class="section-art" id="experiencia">
+      <div class="container">
+        <div class="art-header">
+          <span class="eyebrow eyebrow--light reveal-text">El Arte de la Pizza</span>
+          <h2 class="display-title art-header__title reveal-text">
+            Cinco actos entre<br>
+            <em>la harina y las brasas.</em>
+          </h2>
+          <p class="art-header__lead reveal-text">
+            Desplázate a través del ritual completo de nuestro obrador: desde el tacto sedoso de la masa viva hasta el instante en que la burbuja de masa se dora frente al fuego.
+          </p>
+        </div>
+
+        <div class="art-narrative">
+          <!-- Sticky Visual Stage -->
+          <div class="art-sticky">
+            <div class="art-stage">
+              <div class="art-stage__frame is-active" data-art-frame="0">
+                <img src="assets/images/essence-dough.jpg" alt="Estirado manual de la masa fermentada">
+              </div>
+              <div class="art-stage__frame" data-art-frame="1">
+                <img src="assets/images/menu-burrata.jpg" alt="Manipulación de ingredientes frescos italianos">
+              </div>
+              <div class="art-stage__frame" data-art-frame="2">
+                <img src="assets/images/essence-oven.jpg" alt="Horno de ladrillo encendido con leña de roble">
+              </div>
+              <div class="art-stage__frame" data-art-frame="3">
+                <img src="assets/images/menu-diavola.jpg" alt="Pizza recién horneada saliendo del fuego">
+              </div>
+              <div class="art-stage__frame" data-art-frame="4">
+                <img src="assets/images/art-crust-macro.jpg" alt="Detalle macro del queso fundido y la corteza atigrada">
+              </div>
+
+              <div class="art-stage__glow" aria-hidden="true"></div>
+
+              <div class="art-stage__caption">
+                <span class="art-stage__step-code" id="artStepCode">ACTO 01 / 05 — MASA VIVA</span>
+                <span class="art-stage__telemetry" id="artTelemetry">72H · 4 °C · 70% IDRO</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Scrolling Chapters -->
+          <div class="art-chapters">
+            <article class="art-chapter is-active" data-art-step="0" data-code="ACTO 01 / 05 — MASA VIVA" data-telemetry="72H · 4 °C · 70% IDRO">
+              <span class="art-chapter__num">01 — PREPARACIÓN DE LA MASA</span>
+              <h3 class="art-chapter__title">El estirado que respeta el aire</h3>
+              <p class="art-chapter__text">
+                Nunca usamos rodillo. Con la yema de los dedos empujamos suavemente el gas natural de la fermentación desde el centro hacia el perímetro, dejando intacta la corona que luego crecerá en el horno.
+              </p>
+              <span class="art-chapter__meta">Harina Tipo 00 · Masa Madre · Reposo en cajón de madera</span>
+            </article>
+
+            <article class="art-chapter" data-art-step="1" data-code="ACTO 02 / 05 — DESPENSA FRESCA" data-telemetry="SAN MARZANO · FIOR DI LATTE">
+              <span class="art-chapter__num">02 — MANIPULACIÓN DE INGREDIENTES</span>
+              <h3 class="art-chapter__title">Color, frescura y equilibrio</h3>
+              <p class="art-chapter__text">
+                El tomate se tritura a mano sin cocción previa para conservar su acidez brillante. Sobre él, bastones escurridos de fior di latte, albahaca entera y un hilo continuo de oliva virgen extra en espiral.
+              </p>
+              <span class="art-chapter__meta">Corte diario · Sin conservantes · Trazabilidad italiana</span>
+            </article>
+
+            <article class="art-chapter" data-art-step="2" data-code="ACTO 03 / 05 — FUEGO DE ROBLE" data-telemetry="485 °C · CÚPULA VOLCÁNICA">
+              <span class="art-chapter__num">03 — HORNO ENCENDIDO</span>
+              <h3 class="art-chapter__title">La danza térmica del ladrillo</h3>
+              <p class="art-chapter__text">
+                Alimentado únicamente con leña seca de roble y quebracho blanco, el domo alcanza casi quinientos grados. La llama lame la bóveda e irradia calor directo sobre la superficie mientras la piedra sella la base.
+              </p>
+              <span class="art-chapter__meta">Leña estacionada · Suelo refractario · Llama viva</span>
+            </article>
+
+            <article class="art-chapter" data-art-step="3" data-code="ACTO 04 / 05 — NOVENTA SEGUNDOS" data-telemetry="90 SEG · ROTACIÓN MANUAL">
+              <span class="art-chapter__num">04 — ENTRADA Y SALIDA DEL HORNO</span>
+              <h3 class="art-chapter__title">Precisión en noventa latidos</h3>
+              <p class="art-chapter__text">
+                La pizza entra en la pala de madera y gira dos veces con la palino de acero para equilibrar el tostado. En minuto y medio sale humeante, elástica en el centro y crocante en el borde.
+              </p>
+              <span class="art-chapter__meta">Giro 180° · Vapor instantáneo · Corte inmediato</span>
+            </article>
+
+            <article class="art-chapter" data-art-step="4" data-code="ACTO 05 / 05 — CORNICIONE" data-telemetry="ALVEOLADO · FUNDIDO">
+              <span class="art-chapter__num">05 — QUESO FUNDIDO Y CORTEZA</span>
+              <h3 class="art-chapter__title">El leopardo dorado</h3>
+              <p class="art-chapter__text">
+                Burbujas aireadas con pintas tostadas, salsa reducida al punto exacto y mozzarella brillante que se funde sin soltar suero. Se sirve al instante, antes de que el calor ceda.
+              </p>
+              <span class="art-chapter__meta">Textura nube · Aroma a pan recién hecho</span>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         5. GALERÍA — UNIVERSO VISUAL ASIMÉTRICO
+         =================================================================== -->
+    <section class="section-gallery" id="galeria">
+      <div class="container">
+        <div class="gallery-header">
+          <div>
+            <span class="eyebrow eyebrow--olive reveal-text">Universo Visual</span>
+            <h2 class="display-title gallery-header__title reveal-text">
+              Crónicas <em>del Salón y el Horno</em>
+            </h2>
+          </div>
+          <p class="menu-header__intro reveal-text">
+            Fragmentos cotidianos de nuestra casa: luz cálida sobre piedra travertino, mesas compartidas y el oficio detrás de cada plato. Haz clic en cualquier fotografía para ampliarla.
+          </p>
+        </div>
+
+        <div class="gallery-mosaic">
+          <figure class="gallery-item gallery-item--1 reveal-mask" data-lightbox-src="assets/images/menu-burrata.jpg" data-lightbox-caption="Burrata fresca, prosciutto crudo y aceite virgen extra sobre piedra travertino.">
+            <img src="assets/images/menu-burrata.jpg" alt="Pizza de burrata y prosciutto servida sobre tabla de madera" loading="lazy">
+            <figcaption class="gallery-item__caption">
+              <span>Burrata &amp; Prosciutto</span>
+              <small>Ampliar</small>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-item gallery-item--2 reveal-mask" data-lightbox-src="assets/images/gallery-interior.jpg" data-lightbox-caption="Nuestro salón principal al atardecer con el horno de leña como corazón arquitectónico.">
+            <img src="assets/images/gallery-interior.jpg" alt="Interior arquitectónico de pizzería Napoli con mesas de travertino y horno de leña" loading="lazy">
+            <figcaption class="gallery-item__caption">
+              <span>El Salón &amp; El Arco del Horno</span>
+              <small>Ampliar</small>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-item gallery-item--3 reveal-mask" data-lightbox-src="assets/images/menu-cocktail.jpg" data-lightbox-caption="Hora del aperitivo en nuestra barra de mármol: Negroni Sbagliato y romero fresco.">
+            <img src="assets/images/menu-cocktail.jpg" alt="Cóctel Negroni Sbagliato servido en la barra" loading="lazy">
+            <figcaption class="gallery-item__caption">
+              <span>L'Ora dell'Aperitivo</span>
+              <small>Ampliar</small>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-item gallery-item--4 reveal-mask" data-lightbox-src="assets/images/essence-dough.jpg" data-lightbox-caption="Manos enharinadas dando forma al disco de masa fermentada durante 72 horas.">
+            <img src="assets/images/essence-dough.jpg" alt="Manos estirando masa madre con harina italiana" loading="lazy">
+            <figcaption class="gallery-item__caption">
+              <span>Oficio de Obrado</span>
+              <small>Ampliar</small>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-item gallery-item--5 reveal-mask" data-lightbox-src="assets/images/menu-lasagna.jpg" data-lightbox-caption="Lasagna al forno horneada en cerámica de terracota hasta lograr costra dorada.">
+            <img src="assets/images/menu-lasagna.jpg" alt="Lasagna en fuente de terracota recién horneada" loading="lazy">
+            <figcaption class="gallery-item__caption">
+              <span>Terracota &amp; Ragù</span>
+              <small>Ampliar</small>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-item gallery-item--6 reveal-mask" data-lightbox-src="assets/images/essence-oven.jpg" data-lightbox-caption="El instante exacto en que la pizza entra al calor vivo de los 485 °C.">
+            <img src="assets/images/essence-oven.jpg" alt="Pizzaiolo horneando en el domo de ladrillo" loading="lazy">
+            <figcaption class="gallery-item__caption">
+              <span>Ritual del Fuego</span>
+              <small>Ampliar</small>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-item gallery-item--7 reveal-mask" data-lightbox-src="assets/images/menu-diavola.jpg" data-lightbox-caption="Diavola Calabrese con bordes atigrados y salami artesanal crocante.">
+            <img src="assets/images/menu-diavola.jpg" alt="Pizza Diavola artesanal en plato de gres oscuro" loading="lazy">
+            <figcaption class="gallery-item__caption">
+              <span>Diavola &amp; Peperoncino</span>
+              <small>Ampliar</small>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         6. PEDIDOS Y RESERVACIONES
+         =================================================================== -->
+    <section class="section-orders" id="pedidos">
+      <div class="container">
+        <div class="orders-grid">
+          <div class="orders-info">
+            <span class="eyebrow reveal-text">Pedidos y Mesas</span>
+            <h2 class="display-title orders-info__title reveal-text">
+              En nuestro salón<br>
+              <em>o en tu mesa.</em>
+            </h2>
+            <p class="orders-info__lead reveal-text">
+              Preparamos cada pedido al momento para que llegue con la temperatura y elasticidad del horno recién abierto. Elige entre retirar por barra, envío a domicilio o reservar tu lugar frente al fuego.
+            </p>
+
+            <div class="orders-cta-row reveal-text">
+              <a
+                href="https://wa.me/593962788641?text=Hola%20NAPOLI%2C%20quiero%20hacer%20un%20pedido%20de%20pizza%20artesanal."
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn--primary">
+                Pedir por WhatsApp
+              </a>
+              <a href="#menu" class="btn btn--outline-dark">Ver menú completo</a>
+            </div>
+
+            <div class="service-cards">
+              <div class="service-card reveal-text">
+                <span class="service-card__badge">Take Away</span>
+                <div>
+                  <h3>Para llevar sin espera</h3>
+                  <p>Retira por nuestra barra en Calle Diego de Almagro en 15 a 20 minutos. Cajas térmicas ventiladas que preservan el crocante del borde.</p>
+                </div>
+              </div>
+              <div class="service-card reveal-text">
+                <span class="service-card__badge">Delivery</span>
+                <div>
+                  <h3>Entrega a domicilio propia</h3>
+                  <p>Reparto propio de martes a domingo de 19:30 a 23:30 h en radio de 4&nbsp;km. Recomendamos darle 90 segundos de horno fuerte al recibir si prefieres aún más calor.</p>
+                </div>
+              </div>
+              <div class="service-card reveal-text">
+                <span class="service-card__badge">Salón</span>
+                <div>
+                  <h3>Mesa frente al horno o patio de olivos</h3>
+                  <p>Guardamos mesas para reservas y también destinamos el 30% del salón para quienes llegan de forma espontánea.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Reservation Form Card -->
+          <div class="reservation-card reveal-text">
+            <div class="reservation-card__header">
+              <span class="eyebrow eyebrow--olive">Reservación de Mesas</span>
+              <h3 class="reservation-card__title">Reserva tu <em>noche italiana</em></h3>
+            </div>
+
+            <form id="reservationForm" class="form-grid" novalidate>
+              <div class="form-field">
+                <label for="resName">Nombre completo</label>
+                <input type="text" id="resName" name="name" placeholder="Lucía Ferretti" required>
+              </div>
+              <div class="form-field">
+                <label for="resPhone">WhatsApp / Teléfono</label>
+                <input type="tel" id="resPhone" name="phone" placeholder="+54 9 11 ..." required>
+              </div>
+              <div class="form-field">
+                <label for="resDate">Fecha</label>
+                <input type="date" id="resDate" name="date" required>
+              </div>
+              <div class="form-field">
+                <label for="resTime">Turno</label>
+                <select id="resTime" name="time" required>
+                  <option value="19:30">19:30 h — Primer turno</option>
+                  <option value="20:30" selected>20:30 h — Cena temprana</option>
+                  <option value="21:30">21:30 h — Turno central</option>
+                  <option value="22:30">22:30 h — Turno nocturno</option>
+                </select>
+              </div>
+              <div class="form-field">
+                <label for="resGuests">Comensales</label>
+                <select id="resGuests" name="guests">
+                  <option value="2 personas">2 personas</option>
+                  <option value="3 personas">3 personas</option>
+                  <option value="4 personas">4 personas</option>
+                  <option value="6 personas">6 personas</option>
+                  <option value="8+ personas (mesa larga)">8+ personas (mesa larga)</option>
+                </select>
+              </div>
+              <div class="form-field">
+                <label for="resZone">Ambiente</label>
+                <select id="resZone" name="zone">
+                  <option value="Salón del Horno">Salón del Horno</option>
+                  <option value="Patio de los Olivos">Patio de los Olivos</option>
+                  <option value="Barra de Aperitivos">Barra de Aperitivos</option>
+                </select>
+              </div>
+              <div class="form-field form-field--full">
+                <label for="resNotes">Notas especiales (alergias, celebración)</label>
+                <textarea id="resNotes" name="notes" rows="2" placeholder="Mesa tranquila cerca del horno, aniversario..."></textarea>
+              </div>
+              <div class="form-field form-field--full">
+                <button type="submit" class="btn btn--olive" style="width: 100%;">
+                  Confirmar solicitud por WhatsApp
+                </button>
+              </div>
+            </form>
+
+            <div id="reservationFeedback" class="reservation-feedback" role="status" aria-live="polite"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         7. CONTACTO Y UBICACIÓN
+         =================================================================== -->
+    <section class="section-contact" id="contacto">
+      <div class="container">
+        <div class="contact-grid">
+          <div>
+            <span class="eyebrow eyebrow--light reveal-text">Contacto &amp; Ubicación</span>
+            <h2 class="display-title contact-info__title reveal-text">
+              Encuéntranos<br>
+              <em>junto al fuego.</em>
+            </h2>
+
+            <div class="contact-list">
+              <div class="contact-item reveal-text">
+                <span class="contact-item__label">Dirección</span>
+                <p class="contact-item__value">República y Diego de Almagro</p>
+                <span class="contact-item__sub">En la esquina</span>
+              </div>
+
+              <div class="contact-item reveal-text">
+                <span class="contact-item__label">Horarios de Atención.</span>
+                <p class="contact-item__value">Lunes a Sábados: 12:00 – 21:30 h.</p>
+                <p class="contact-item__value">Domingos: 12:00 – 19:30 h</p>
+                <span class="contact-item__sub"> Feriados (consulte mediante WhatsApp).</span>
+              </div>
+
+              <div class="contact-item reveal-text">
+                <span class="contact-item__label">WhatsApp, Teléfono &amp; Correo</span>
+                <p class="contact-item__value">
+                  <a href="https://wa.me/593987135012" target="_blank" rel="noopener noreferrer">+593 98 713 5012</a>
+                </p>
+                <span class="contact-item__sub">
+                  Tel. Salón: <a href="tel:+593987135012">+593 98 713 5012</a> · Email: <a href="mailto:hola@fornonapoli.com">hola@fornonapoli.com</a>
+                </span>
+              </div>
+            </div>
+
+            <div class="social-row reveal-text">
+              <a href="https://www.instagram.com/trattoria_napoli.ec/" target="_blank" rel="noopener noreferrer" class="social-pill">Instagram @forno.napoli</a>
+              <a href="https://wa.me/593987135012" target="_blank" rel="noopener noreferrer" class="social-pill">WhatsApp Directo</a>
+              <a href="https://tiktok.com" target="_blank" rel="noopener noreferrer" class="social-pill">TikTok</a>
+            </div>
+          </div>
+
+          <section class="location">
+    <div class="location__map">
+        <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d997.4487854195985!2d-78.48475647165297!3d-0.19530145889010625!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x91d59bbc9f31d537%3A0x95eb83c3a3e40591!2sTrattoria%20Pizzeria%20Napoli!5e0!3m2!1ses!2sec!4v1797405708462!5m2!1ses!2sec" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"
+            width="100%"
+            height="450"
+            style="border:0;"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+    </div>
+</section>
+
+            <!-- Venue Photos -->
+            <div class="venue-strip">
+              <div class="venue-thumb reveal-mask">
+                <img src="assets/images/gallery-interior.jpg" alt="Salón interior de NAPOLI con luz cálida y horno a la vista" loading="lazy">
+              </div>
+              <div class="venue-thumb reveal-mask">
+                <img src="assets/images/menu-cocktail.jpg" alt="Barra de aperitivos y cristalería en NAPOLI" loading="lazy">
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <span>© 2026 NAPOLI — Forno &amp; Fermento · Pizzería Artesanal</span>
+      <span>Inspiración Editorial Contemporánea · Masa Madre 72h</span>
+    </div>
+  </footer>
+
+  <!-- =====================================================================
+       WHATSAPP ORDER BUILDER DRAWER
+       ===================================================================== -->
+  <div class="order-drawer-backdrop" id="orderBackdrop" aria-hidden="true"></div>
+  <aside class="order-drawer" id="orderDrawer" aria-label="Resumen de pedido" aria-hidden="true">
+    <div class="order-drawer__head">
+      <h2 class="order-drawer__title">Tu Pedido <em>al Horno</em></h2>
+      <button type="button" class="map-btn" id="closeOrderDrawerBtn" aria-label="Cerrar pedido">✕</button>
+    </div>
+
+    <div class="order-drawer__body" id="orderItemsContainer">
+      <p style="color: var(--ink-muted); font-size: 0.95rem;">
+        Aún no agregaste platos. Explora el menú y pulsa <strong>+ Añadir</strong> para enviar tu orden armada directamente por WhatsApp.
+      </p>
+    </div>
+
+    <div class="order-drawer__foot">
+      <div class="order-total">
+        <span>Total Estimado</span>
+        <strong id="orderTotalValue">$0</strong>
+      </div>
+      <a
+        href="https://wa.me/593962788641"
+        target="_blank"
+        rel="noopener noreferrer"
+        id="sendOrderWhatsAppBtn"
+        class="btn btn--primary"
+        style="width: 100%;">
+        Enviar pedido por WhatsApp
+      </a>
+    </div>
+  </aside>
+
+  <!-- =====================================================================
+       EDITORIAL GALLERY LIGHTBOX
+       ===================================================================== -->
+  <div class="lightbox" id="galleryLightbox" role="dialog" aria-modal="true" aria-hidden="true" aria-label="Visor de fotografía">
+    <button type="button" class="lightbox__close" id="lightboxCloseBtn" aria-label="Cerrar fotografía">✕</button>
+    <figure class="lightbox__figure">
+      <img src="" alt="" id="lightboxImg">
+      <figcaption class="lightbox__caption" id="lightboxCaption"></figcaption>
+    </figure>
+  </div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
