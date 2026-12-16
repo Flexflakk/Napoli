@@ -6,7 +6,7 @@
 (() => {
   'use strict';
 
-  const WHATSAPP_NUMBER = '593962788641';
+  const WHATSAPP_NUMBER = '593987135012';
   const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
   // ------------------------------------------------------------------------
